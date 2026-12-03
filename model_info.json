@@ -1,0 +1,35 @@
+{
+  "metrics": {
+    "CatBoost (used in app)": {
+      "MAE": 23.37,
+      "RMSE": 29.8
+    },
+    "Random Forest": {
+      "MAE": 25.95,
+      "RMSE": 33.34
+    },
+    "Linear baseline": {
+      "MAE": 27.5,
+      "RMSE": 35.53
+    },
+    "Mean baseline": {
+      "MAE": 81.43,
+      "RMSE": 105.71
+    }
+  },
+  "importance": {
+    "seat_category": 0.3534,
+    "format": 0.2559,
+    "theatre": 0.185,
+    "movie_popularity_score": 0.0602,
+    "occupancy_pct": 0.0439,
+    "is_weekend": 0.0306,
+    "is_peak_time": 0.0281,
+    "hour": 0.0251,
+    "advance_booking_days": 0.0093,
+    "is_matinee": 0.0047,
+    "day_of_week": 0.0026,
+    "is_holiday": 0.001
+  },
+  "rows": 30000
+}
